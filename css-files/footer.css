@@ -45,6 +45,24 @@ footer{
     border-radius: 50px
 }
 
+
+.footer-section{
+    display: flex;
+}
+
+.box-for-nameaddress{
+    justify-content: flex-start;
+}
+
+.box-for-company-name{
+    justify-content: center;
+}
+
+.box-for-footer-links{
+    justify-content: flex-start;
+
+}
+
 .noto-serif {
   font-family: "Noto Serif", serif;
   font-optical-sizing: auto;
@@ -65,14 +83,5 @@ footer{
   /* text-transform: uppercase; */
 }
 
-.box-for-nameaddress{
-    display: flex;
-    justify-content: left;
-}
 
-.box-for-company-name{
-    display: flex;
-    justify-content: center;
-
-}
 

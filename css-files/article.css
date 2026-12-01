@@ -1,3 +1,22 @@
+
+
+.articles{
+    display: flex;
+    /* border: 2px solid blue; */
+    flex-direction: column;
+}
+.articles-title{
+    /* border: 2px solid blue; */
+    align-self: center;
+}
+
+.thanksgiving-article{
+    /* border: 2px solid blue; */
+    display: flex;
+
+
+}
+
 .img-1{
     background-image: url(../images/thanksgiving.jpg);
     background-repeat: no-repeat;
@@ -5,40 +24,77 @@
     height: 30vh;  
     width: 60em;
     border-radius: 10%;
-    
+    margin: 10px;    
 }
 
 
-
-.articles{
-    display: flex;
-    border: 2px solid blue;
-    flex-direction: column;
-}
-.articles-title{
-    border: 2px solid blue;
-    align-self: center;
-}
-
-.thanksgiving-article{
-    border: 2px solid blue;
-    display: flex;
-
-
-}
 
 .thanksgiving-title{
-    border: 2px solid blue;
-    
+    /* border: 2px solid blue; */
+    margin: 10px;
 
 
 }
 
 .thanksgiving-date{
-    border: 2px solid blue;
-    align-self: center;
+    /* border: 2px solid blue; */
 
 
+}
+
+
+.losangeles-article{
+    display: flex;
+    /* border: 2px solid blue; */
+}
+
+.img-2{
+    background-image: url(../images/losangelesfloods.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30vh;  
+    width: 42em;
+    border-radius: 10%;
+    margin: 10px;    
+
+}
+
+.losangeles-title{
+    /* border: 2px solid blue; */
+    margin: 10px;
+
+
+}
+
+.losangeles-date{
+    /* border: 2px solid blue; */
+    
+}
+
+.maine-article{
+    /* border: 2px solid blue; */
+    display: flex;
+}
+
+.img-3{
+    background-image: url(../images/maineweather.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30vh;  
+    width: 60em;
+    border-radius: 10%;
+    margin: 10px;    
+
+}
+
+.maine-title{
+    /* border: 2px solid blue; */
+    margin: 10px;
+
+}
+
+.maine-date{
+    /* border: 2px solid blue; */
 }
 
 .noto-serif {
@@ -60,3 +116,4 @@
   line-height: 1.6;
   /* text-transform: uppercase; */
 }
+
