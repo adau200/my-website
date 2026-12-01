@@ -2,7 +2,6 @@
 
 .articles{
     display: flex;
-    /* border: 2px solid blue; */
     flex-direction: column;
 }
 .articles-title{
@@ -11,8 +10,11 @@
 }
 
 .thanksgiving-article{
-    /* border: 2px solid blue; */
     display: flex;
+    box-shadow: 10px 10px 20px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 5%;
+    margin: 20px;
+    
 
 
 }
@@ -45,7 +47,12 @@
 
 .losangeles-article{
     display: flex;
-    /* border: 2px solid blue; */
+    box-shadow: 10px 10px 20px 5px rgba(0, 0, 0, 0.5);
+    margin: 20px;
+    border-radius: 5%;
+
+
+
 }
 
 .img-2{
@@ -74,6 +81,12 @@
 .maine-article{
     /* border: 2px solid blue; */
     display: flex;
+    box-shadow: 10px 10px 20px 5px rgba(0, 0, 0, 0.5);
+    margin: 20px;
+    border-radius: 5%;
+
+
+
 }
 
 .img-3{

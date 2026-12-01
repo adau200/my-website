@@ -66,7 +66,7 @@
 
 // Arithmetic Operators
 // Basic Operators: +, -, *(multiplication), / (division)
-console.log(5*2)
+// console.log(5*2)
 // Modulus Operator a % b -> remainder after diving by a b 
 // Exponents: a ** b --> a raised to the b power
 // Increment (++) & Decrement (--): Quick +1 or -1 operations
@@ -111,3 +111,59 @@ lives-- //(lives = lives -1 )
 // const totalAmount = tipAmount+billAmount
 // const receipt = 'billAmount+tipPercentage+tipAmount+totalAmount'
 // console.log (receipt)
+
+// Javascript Functions
+
+// Standard Function
+
+function slope(x1, y1, x2, y2) {
+    const numerator = y2 - y1;
+    const denominator = x2 - x1
+
+    if (denominator === 0) {
+        return NaN
+    }
+    
+
+    slope = numerator / denominator
+
+    return slope
+}
+
+// user_slope = slope(5, 17, 3, 7)
+// console.log(user_slope)
+
+
+
+// Arrow Functions
+// const function_name = (params) ==> {
+//      body of function
+//    }
+// const slope2 = (x1, y1, x2, y2) => {
+
+// }
+
+// const
+
+// Basic Arrow Function
+// const function_name = (params) => code to be executed
+
+const tipCalculator = (billAmount, tipPercent) => billAmount*tipPercent/100 
+
+const tip = tipCalculator(100, 20)
+
+console.log(`The tip is $${tip}`) // String literal
+
+// can include curly braces and return
+
+
+
+const fahrenheitToCelcius = (tempF) => {
+    return (F - 32)*5/9
+}
+fahrenheitToCelcius(212, 68)
+
+
+const 
+
+console.log()
