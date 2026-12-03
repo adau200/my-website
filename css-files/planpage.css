@@ -1,0 +1,72 @@
+
+    
+.whole-plan-box{
+    display: flex;
+    border: 2px solid blue;
+    flex-direction: column;
+
+}
+
+.top-section{
+    display: flex;
+    border: 2px solid blue;
+    align-self: center;
+    width: 50%;
+    flex-direction: column;
+
+}
+
+.choose-your-plan{
+    border: 2px solid blue;
+
+}
+
+.cyp-description{
+    border: 2px solid blue;
+
+}
+
+.billing-box{
+    border: 2px solid blue;
+    display: flex;
+
+
+}
+
+.button-blue{
+    display: flex;
+    border: 20px solid #3457dc;
+    border-radius: 30%;
+    width: 20%
+}
+.button-white{
+    border: 10px solid white;
+    border-radius: 5%;
+
+}
+
+.billed-monthly{
+    border: 2px solid blue;
+    width: 50%;
+
+}
+
+.billed-annualy{
+    border: 2px solid blue;
+    width: 50%;
+
+
+}
+
+
+.middle-section{
+    display: flex;
+    border: 2px solid blue;
+    
+}
+
+.top-section{
+    display: flex;
+    border: 2px solid blue;
+}
+
