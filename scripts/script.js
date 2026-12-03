@@ -148,22 +148,44 @@ function slope(x1, y1, x2, y2) {
 // Basic Arrow Function
 // const function_name = (params) => code to be executed
 
-const tipCalculator = (billAmount, tipPercent) => billAmount*tipPercent/100 
+// const tipCalculator = (billAmount, tipPercent) => billAmount*tipPercent/100 
 
-const tip = tipCalculator(100, 20)
+// const tip = tipCalculator(100, 20)
 
-console.log(`The tip is $${tip}`) // String literal
+// console.log(`The tip is $${tip}`) // String literal
 
-// can include curly braces and return
+// // can include curly braces and return
 
-
-
-const fahrenheitToCelcius = (tempF) => {
-    return (F - 32)*5/9
+function fahrenheitToCelcius(F) {
+    return (F - 32)*5/9;
 }
-fahrenheitToCelcius(212, 68)
 
 
-const 
+const Celcius1 = fahrenheitToCelcius(212)
 
-console.log()
+console.log(Celcius1)
+
+const Celcius2 = fahrenheitToCelcius(68)
+
+console.log(Celcius2)
+
+
+const milestoKilometers = (miles) =>  miles*1.609;
+
+
+const miles1 = milestoKilometers(5)
+
+console.log(miles1)
+
+const miles2 = milestoKilometers(26.2)
+
+console.log(miles2)
+
+const calculateTotalCost = (price, taxRate, shippingFee) => {
+    return price + taxRate + shippingFee
+   
+}
+
+const totalcost = calculateTotalCost(50, 0.06, 8)
+
+console.log(totalcost)
