@@ -7,6 +7,8 @@
 
 }
 
+
+
 .top-section{
     display: flex;
     border: 2px solid blue;
@@ -33,18 +35,6 @@
 
 }
 
-.button-blue{
-    display: flex;
-    border: 20px solid #3457dc;
-    border-radius: 30%;
-    width: 20%
-}
-.button-white{
-    border: 10px solid white;
-    border-radius: 5%;
-
-}
-
 .billed-monthly{
     border: 2px solid blue;
     width: 50%;
@@ -58,15 +48,118 @@
 
 }
 
+.button {
+    font-size: 2rem;
+    right: 40px;
+    padding: .5em;
+    top: 15px;    
+    cursor: pointer;
+    color:#3457dc;
+    border: 2px solid blue;
+
+}
+
 
 .middle-section{
     display: flex;
     border: 2px solid blue;
     
+    
 }
 
-.top-section{
+.middle-boxes{
     display: flex;
     border: 2px solid blue;
 }
 
+.free{
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+}
+
+.free-header-and-cost{
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.free-header{
+    border: 2px solid blue;
+    display: flex;
+
+}
+
+.free-cost{
+    border: 2px solid blue;
+    display: flex;
+}
+
+.free-description{
+    border: 2px solid blue;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+.for-early-users{
+    border: 2px solid blue;
+}
+
+.free-create-account{
+    border: 2px solid blue;
+}
+
+.standard{
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+}
+
+.standard-header-and-cost{
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+}
+
+.standard-header{
+    border: 2px solid blue;
+
+}
+
+.standard-cost{
+    border: 2px solid blue;
+}
+
+.request-box{
+    display: flex;
+    border: 2px solid blue;
+
+}
+
+.enterprise{
+    display: flex;
+
+}
+
+.enterprise-header-and-cost{
+    display: flex;
+    align-items: column;
+}
+
+.request-dropdown{
+}
+
+
+
+.fa-angle-up{
+    color: #202842;
+    font-size: 1.5rem;
+    rotate:calc(180deg);
+
+}
+
+.standard-description{
+
+}
