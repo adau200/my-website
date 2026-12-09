@@ -156,36 +156,58 @@ function slope(x1, y1, x2, y2) {
 
 // // can include curly braces and return
 
-function fahrenheitToCelcius(F) {
-    return (F - 32)*5/9;
-}
+// function fahrenheitToCelcius(F) {
+//     return (F - 32)*5/9;
+// }
 
 
-const Celcius1 = fahrenheitToCelcius(212)
+// const Celcius1 = fahrenheitToCelcius(212)
 
-console.log(Celcius1)
+// console.log(Celcius1)
 
-const Celcius2 = fahrenheitToCelcius(68)
+// const Celcius2 = fahrenheitToCelcius(68)
 
-console.log(Celcius2)
-
-
-const milestoKilometers = (miles) =>  miles*1.609;
+// console.log(Celcius2)
 
 
-const miles1 = milestoKilometers(5)
+// const milestoKilometers = (miles) =>  miles*1.609;
 
-console.log(miles1)
 
-const miles2 = milestoKilometers(26.2)
+// const miles1 = milestoKilometers(5)
 
-console.log(miles2)
+// console.log(miles1)
 
-const calculateTotalCost = (price, taxRate, shippingFee) => {
-    return price + taxRate + shippingFee
+// const miles2 = milestoKilometers(26.2)
+
+// console.log(miles2)
+
+// const calculateTotalCost = (price, taxRate, shippingFee) => {
+//     return price + taxRate + shippingFee
    
-}
+// }
 
-const totalcost = calculateTotalCost(50, 0.06, 8)
+// const totalcost = calculateTotalCost(50, 0.06, 8)
 
-console.log(totalcost)
+// console.log(totalcost)
+
+const myPlaylist = ["Milk", "Summertime Blue", "At The End Of The Drive", "Footsteps"];
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+
+console.log(myPlaylist[0]);
+console.log(myPlaylist[2]);
+console.log(myPlaylist[myPlaylist.length-1]);
+
+myPlaylist.push("Snow Drop");
+myPlaylist.unshift("Midnight Highway");
+
+console.log(myPlaylist);
+console.log(myPlaylist.length);
+
+const last = myPlaylist.pop();
+
+console.log(last);
+
+myPlaylist[1] = "1988";
+
+console.log(myPlaylist);
