@@ -25,6 +25,7 @@
 
 .choose-your-plan{
     /* border: 2px solid blue; */
+    color: #0e111b;
 
 }
 
@@ -85,12 +86,15 @@
     display: flex;
     flex-direction: column;
     padding: 20px;
+    
 }
 
 .free-header-and-cost{
     /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
+    color: #0e111b;
+
 
 }
 
@@ -109,16 +113,25 @@
     /* border: 2px solid blue; */
     display: flex;
     align-items: flex-end;
+    color: #202842;
     
 
 }
 
 .for-early-users{
-    /* border: 2px solid blue; */
+    border: 2px solid #90a7fe;
+    
 }
 
 .free-create-account{
-    /* border: 2px solid blue; */
+    border: 2px solid blue;
+    display: flex;
+}
+
+.free-create-account-words{
+    border: 2px solid blue;
+    color: #90a7fe;
+    align-self: flex-end;
 }
 
 .standard{
@@ -133,6 +146,8 @@
     /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
+    color: #0e111b;
+
 }
 
 .standard-header{
@@ -141,7 +156,22 @@
 }
 
 .standard-cost{
-    /* border: 2px solid blue; */
+    border: 2px solid blue;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+.standard-description{
+    color: #202842;
+
+}
+
+.standard-create-account{
+    background-color: #4265e3;
+    padding: 10px;
+    border-radius: 5%;
+    color: white;
 }
 
 .request-box{
@@ -155,6 +185,7 @@
     border: 2px solid blue;
     flex-direction: column;
     padding: 20px;
+    
 
 }
 
@@ -163,6 +194,8 @@
     align-items: column;
     /* border: 2px solid blue; */
     flex-direction: column;
+    color: #0e111b;
+
 }
 
 .enterprise-description{
@@ -171,6 +204,9 @@
 
 .enterprise-create-account{
     /* border: 2px solid blue; */
+    color: #90a7fe;
+    align-self: flex-end;
+
 }
 
 
@@ -193,6 +229,13 @@
 
 }
 
-h3{
-    color: #202842;
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 1;
+  font-style: normal;
+  font-variation-settings:
+    "width" 100;
+  line-height: 1.6;
+  /* text-transform: uppercase; */
 }
