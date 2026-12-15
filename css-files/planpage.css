@@ -19,6 +19,7 @@
     align-self: center;
     width: 50%;
     flex-direction: column;
+
     
 
 }
@@ -70,6 +71,7 @@
     display: flex;
     /* border: 2px solid blue; */
     justify-content: space-around;
+    
 
     
     
@@ -96,6 +98,7 @@
     flex-direction: column;
     color: #0e111b;
     height: 20%;
+    align-items: center;
 
 
 }
@@ -103,12 +106,14 @@
 .free-header{
     /* border: 2px solid blue; */
     display: flex;
+    
 
 }
 
 .free-cost{
     /* border: 2px solid blue; */
     display: flex;
+    align-self: center;
 }
 
 .free-description{
@@ -116,7 +121,7 @@
     display: flex;
     align-items: flex-end;
     color: #202842;
-    height: 30%;
+    height: 15%;
 
     
 
@@ -130,13 +135,23 @@
 .free-create-account{
     border: 2px solid blue;
     display: flex;
-    height: 30%;
+    height: 35%;
+    flex-direction: column;
+    justify-content: end;
+    
 }
+
 
 .free-create-account-words{
     border: 2px solid blue;
     color: #90a7fe;
-    align-self: flex-end;
+    align-self: center;
+
+    
+}
+
+.free-create-account-actual-words{
+
 }
 
 .standard{
@@ -153,7 +168,7 @@
     display: flex;
     flex-direction: column;
     color: #0e111b;
-    height: 40%;
+    height: 20%;
 
 }
 
@@ -169,15 +184,51 @@
 
 }
 
-.standard-description{
-    color: #202842;
+.request-box{
     border: 2px solid blue;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.request-dropdown{
+    border: 2px solid blue;
+    display: flex;
+}
+
+.request-words{
+    border: 2px solid blue;
+}
+
+.monthly-active-users{
+    border: 2px solid blue;
+}
+
+.standard-description-account{
+    border: 2px solid red;
+}
+
+.standard-description{
+    display: flex;
+    height: 30%;
+    border: 2px solid blue;
+    align-items: flex-end;
+
 
 }
 
+.standrd-description-words{
+    color: #202842;
+}
+
+
+
 .standard-create-account{
     border: 2px solid blue;
-    height: 20%;
+    height: 25%;
+    display: flex;
+
 }
     
 
@@ -187,6 +238,7 @@
     border-radius: 5%;
     color: white;
     border: 2px solid blue;
+    align-self: flex-end;
 }
 
 
@@ -225,7 +277,6 @@
 
 .enterprise-create-account-box{
     border: 2px solid blue;
-    padding: 100px;
     
 
 }
