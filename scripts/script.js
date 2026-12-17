@@ -190,24 +190,59 @@ function slope(x1, y1, x2, y2) {
 
 // console.log(totalcost)
 
-const myPlaylist = ["Milk", "Summertime Blue", "At The End Of The Drive", "Footsteps"];
-console.log(myPlaylist)
-console.log(myPlaylist.length)
+// const myPlaylist = ["Milk", "Summertime Blue", "At The End Of The Drive", "Footsteps"];
+// console.log(myPlaylist)
+// console.log(myPlaylist.length)
 
-console.log(myPlaylist[0]);
-console.log(myPlaylist[2]);
-console.log(myPlaylist[myPlaylist.length-1]);
+// console.log(myPlaylist[0]);
+// console.log(myPlaylist[2]);
+// console.log(myPlaylist[myPlaylist.length-1]);
 
-myPlaylist.push("Snow Drop");
-myPlaylist.unshift("Midnight Highway");
+// myPlaylist.push("Snow Drop");
+// myPlaylist.unshift("Midnight Highway");
 
-console.log(myPlaylist);
-console.log(myPlaylist.length);
+// console.log(myPlaylist);
+// console.log(myPlaylist.length);
 
-const last = myPlaylist.pop();
+// const last = myPlaylist.pop();
 
-console.log(last);
+// console.log(last);
 
-myPlaylist[1] = "1988";
+// myPlaylist[1] = "1988";
 
-console.log(myPlaylist);
+// console.log(myPlaylist);
+
+
+// Standard for loop
+
+
+
+const testScores = [88, 94, 76, 100, 82, 91];
+
+let totalPoints = 0
+
+let averageScore = 0
+
+let highestScore = 0
+
+
+
+for (let i = 0; i < testScores.length; i++) {
+    totalPoints = totalPoints + testScores[i]
+    if(testScores[i] > highestScore){
+        highestScore = testScores[i]
+    }
+
+}
+
+averageScore = totalPoints/testScores.length
+averageScore = Math.round(averageScore)
+
+
+
+for (let i = 0; i < testScores.length; i++) {
+    console.log(`Test #${i + 1}: ${testScores[i]}%`);
+}
+console.log('Total Points: ' + totalPoints)
+console.log('Class Average: ' + averageScore+'%')
+console.log('Highest Score in Class: ' + highestScore+'%')
