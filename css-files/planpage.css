@@ -15,7 +15,7 @@
 
 .top-section{
     display: flex;
-    border: 2px solid blue;
+    /* border: 2px solid blue; */
     align-self: center;
     width: 50%;
     flex-direction: column;
@@ -27,30 +27,45 @@
 .choose-your-plan{
     /* border: 2px solid blue; */
     color: #0e111b;
+    display: flex;
+    align-self: center;
 
 }
 
 .cyp-description{
     /* border: 2px solid blue; */
+    justify-self: center;
+    color: #202842;
+
+
+
 
 }
 
 .billing-box{
     /* border: 2px solid blue; */
     display: flex;
+    align-self: center;
+        color: #202842;
+
 
 
 }
 
+
+
 .billed-monthly{
     /* border: 2px solid blue; */
-    width: 50%;
+    display: flex;
+    align-self: center;
+
 
 }
 
 .billed-annualy{
     /* border: 2px solid blue; */
-    width: 50%;
+    display: flex;
+    align-self: center;
 
 
 }
@@ -89,7 +104,7 @@
     /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
-    padding: 20px;
+    padding: 60px;
     height: 80vh;
     box-shadow: 0px 20px 20px rgba(0, 0, 0, 0.5);
     margin: 70px;
@@ -108,7 +123,7 @@
 
 
 }
-
+ 
 .free-header{
     /* border: 2px solid blue; */
     display: flex;
@@ -128,6 +143,7 @@
     align-items: flex-end;
     color: #202842;
     height: 15%;
+    /* align-self: center; */
 
     
 
@@ -173,16 +189,16 @@
 
 
 
-} */
+ */
 
-.standard-header-and-cost{
+/* .standard-header-and-cost{
     /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
     color: #0e111b;
     height: 20%;
 
-}
+} */
 
 .standard-header{
     /* border: 2px solid blue; */
@@ -205,8 +221,21 @@
 
 
 .request-dropdown{
-    /* border: 2px solid blue; */
+    /* border: 2px solid blue */
     display: flex;
+}
+
+.dropdown-arrow-box{
+    display: flex;
+    justify-content: end;
+    border: 2px blue solid;
+
+}
+
+.dropdown-arrow{
+    border: 2px rgb(72, 19, 19) solid;
+
+
 }
 
 .request-words{
@@ -226,11 +255,23 @@
     height: 30%;
     /* border: 2px solid blue; */
     align-items: flex-end;
+    /* align-self: center; */
+    
 
 
 }
 
-.standrd-description-words{
+.standard-description-words-box{
+    height: 50vh;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+
+}
+
+.standard-description-words{
     color: #202842;
 }
 
@@ -240,6 +281,8 @@
     /* border: 2px solid blue; */
     height: 20%;
     display: flex;
+    align-self: center;
+    
 
 }
     
@@ -251,6 +294,8 @@
     color: white;
     /* border: 2px solid blue; */
     align-self: flex-end;
+    box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.5);
+
 }
 
 
@@ -259,6 +304,8 @@
     /* border: 2px solid blue; */
 
 }
+
+
 
 /* .enterprise{
     display: flex;
@@ -272,7 +319,7 @@
 
     
 
-} */
+*/
 
 .enterprise-header-and-cost{
     display: flex;
@@ -281,6 +328,11 @@
     flex-direction: column;
     color: #0e111b;
     height: 20%;
+    
+
+}
+
+.enterprise-header{
 
 }
 
@@ -305,6 +357,8 @@
     flex-direction: column;
     height: 35%;
     justify-content: end;
+    align-self: center;
+
     
     
 
@@ -321,8 +375,10 @@
 
 .bottom-section{
     display: flex;
-    align-self: center;
-    border: 2px solid blue;
+    justify-content: center;
+    /* border: 2px solid blue; */
+    color:  #90a7fe;
+;
 }
 
 
@@ -347,4 +403,18 @@
     "width" 100;
   line-height: 1.6;
   /* text-transform: uppercase; */
+}
+
+.header-and-cost{
+    display: flex;
+    flex-direction: column;
+    color: #0e111b;
+    height: 20%;
+    /* border: 2px solid blue; */
+    align-items: center;
+}
+  
+
+.dropdown-arrow{
+    align-self: self-end;
 }
