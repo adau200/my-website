@@ -157,7 +157,7 @@
 .free-create-account{
     /* border: 2px solid blue; */
     display: flex;
-    height: 35%;
+    height: 70%;
     flex-direction: column;
     justify-content: end;
     
@@ -228,12 +228,12 @@
 .dropdown-arrow-box{
     display: flex;
     justify-content: end;
-    border: 2px blue solid;
+    margin-left: 140px;
+
 
 }
 
 .dropdown-arrow{
-    border: 2px rgb(72, 19, 19) solid;
 
 
 }
@@ -279,7 +279,7 @@
 
 .standard-create-account{
     /* border: 2px solid blue; */
-    height: 20%;
+    height: 70%;
     display: flex;
     align-self: center;
     
@@ -355,7 +355,7 @@
     /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
-    height: 35%;
+    height: 70%;
     justify-content: end;
     align-self: center;
 

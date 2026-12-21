@@ -117,3 +117,169 @@
                 </div>
                 
             </section> -->
+
+
+
+
+
+
+
+
+
+              
+           <section class="plan-section">
+                <div class="whole-plan-box open-sans">
+                    <div class="top-section">
+                        <div class="choose-your-plan">
+                            <h1>
+                                Choose your plan
+                            </h1>
+                        </div>
+                        <div class="cyp-description">
+                            <h3>
+                                Be the first to know when boardme launches. Early accesss users will receive an extended free trial and early bird pricing options
+                            </h3>
+                        </div>
+                        <div class="billing-box">
+                            <div class="billed-monthly">
+                                <h3>Billed monthly</h3>
+                            </div>
+                            <div class="button"><i class="fa-solid fa-toggle-on"></i>
+                                
+                            </div> 
+                            <div class="billed-annualy">
+                                <h3>Billed annualy</h3>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="middle-section">
+                        <div class="middle-boxes">
+                            <div class="card free">
+                                <div class="free-header-and-cost">
+                                        <div class="free-header">
+                                        <h2>Free</h2>
+                                        </div>
+                                        <div class="free-cost">
+                                            <h1>$0</h1>
+                                        </div>
+                                </div>
+                                    
+                                <div class="free-description">
+                                    <ul>
+                                        <li>500 requests</li>
+                                        <li>Unlimited requests</li>
+                                        <li>extended free trial</li>
+
+                                    </ul>
+                                        <div class="for-early-users" style="color: #90a7fe">
+                                            <h5>FOR EARLY USERS</h5>
+                                            
+                                        </div>
+                                </div>
+                                <div class="free-create-account">
+                                        <div class="free-create-account-words">
+                                            <div class="free-create-account-actual-words">
+                                            <h3>Create Account</h3>
+                                            </div>
+                                        </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="card standard">
+                                <div class="header-and-cost standard-header-and-cost">
+                                    <div class="standard-header">
+                                        <h2>Standard</h2>
+                                    </div>
+                                    <div class="standard-cost">
+                                        <div class="$99">
+                                            <h1>$99</h1>
+                                        </div>
+                                        <div class="month">
+                                            <h3>/month</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                    <div class="standard-description">
+                                        <div class="request-box">
+                                            <div class="request-dropdown">
+                                                <div class="request-words">
+                                                    <h3>2500 requests</h3>
+                                                </div>
+                                                <div class="dropdown-arrow-box">
+                                                    <div class="dropdown-arrow"><i class="fa-solid fa-angle-up"></i>
+                                                    </div>
+                                                </div>
+                                                
+                                            </div>
+                                            
+                                            <div class="monthly-active-users">
+                                                <h5 style="color: #90a7fe;">Monthly active users</h5>
+                                            </div>
+                                            <div class="standard-description-words-box">
+                                                <div class="standard-description-words">
+                                                    <ul>
+                                                        <li>2500 requests</li>
+                                                        <li>Unlimited projects</li>
+                                                        <li>extended free trial</li>
+
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        
+                                        
+                                    </div>
+                                    <div class="standard-create-account">
+                                        <div class="standard-create-account-words">
+                                            <h3>Create Account</h3>
+
+                                        </div>
+                                    </div>
+                                
+                            </div>
+                            <div class="card enterprise">
+                                <div class="header-and-cost enterprise-header-and-cost">
+                                    <div class="enterprise-header">
+                                        <h2>Enterprise</h2>
+                                    </div>
+                                    <div class="enterprise-cost">
+                                        <h1>Let's Talk!</h1>
+                                    </div>
+                                 </div>
+                                <div class="enterprise-description">
+                                    <div class="enterprise-words">
+                                        <ul>
+                                            <li>500 Request</li>
+                                            <li>Unlimited projects</li>
+                                            <li>extended free trial</li>
+                                        </ul>
+                                    </div>    
+                                </div>
+                                <div class="enterprise-create-account-box">
+                                        <div class="enterprise-create-account">
+                                                <h3>Create Account</h3>
+                                        </div>
+                            
+                                </div>
+                                
+                                
+                                </div>
+                                
+                               
+                                
+                            </div>
+                        </div>
+                        
+
+                    </div>
+                    <div class="bottom-section">
+                        <div class="bottom-text open-sans">
+                            <h3>No credit card required</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+           </section>

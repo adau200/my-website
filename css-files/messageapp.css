@@ -1,0 +1,31 @@
+.middle-section{
+    display: flex;
+    flex-direction: column;
+}
+
+.top-section{
+    display: flex;
+    flex-direction: row;
+}
+
+.search-icon{
+    margin-left: 150px;
+}
+
+.msgbox{
+    display: flex;
+    margin: 10px;
+
+}
+
+.msg-image{
+    background-image: url(../images/anonymous.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid blue;
+}
+
+.search-icon{
+    font-size: 50px;
+
+}
