@@ -10,6 +10,8 @@
 
 .search-icon{
     margin-left: 150px;
+    font-size: 50px;
+
 }
 
 .msgbox{
@@ -22,10 +24,46 @@
     background-image: url(../images/anonymous.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    border: 2px solid blue;
+    width: 40%;
+    margin-right: 20px;
 }
 
-.search-icon{
-    font-size: 50px;
 
+.gray-dot{
+    border: 5px solid gray;
+    border-radius: 60%;
+    height: 1vh;
+    margin-left: 100px;
+    
+}
+
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 1;
+  font-style: normal;
+  font-variation-settings:
+    "width" 100;
+  line-height: 1.6;
+}
+
+.noto-serif {
+  font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  font-weight: 1;
+  font-style: normal;
+  font-variation-settings:
+    "width" 100;
+}
+
+h1{
+    color: #252f4d;
+}
+
+h2{
+    color: #252f4d;
+}
+
+h3{
+    color: #949cae;
 }
